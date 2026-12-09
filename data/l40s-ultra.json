@@ -1,0 +1,151 @@
+{
+ "label": "l40s-ultra",
+ "resources_idle": {
+  "vram_used_total_mib": "33159, 46068",
+  "ram_used_mib": "29962",
+  "ram_total_mib": "227495"
+ },
+ "single": {
+  "zh": {
+   "decode_tok_s_median": 99.3,
+   "ttft_s_median": 0.071,
+   "tokens": [
+    512,
+    512,
+    512
+   ],
+   "runs": [
+    {
+     "ttft_s": 0.074,
+     "tokens": 512,
+     "total_s": 5.46,
+     "decode_tok_s": 95.1,
+     "text": "# GPU 雲端租用：小型 AI 團隊的致勝關鍵\n\n在人工智慧競爭日趨激烈的時代，運算資源往往決定了一個團隊能否將創意轉化為實際產品。對於規模有限的小型 AI 團隊而言，自行購置高效能 GPU 伺服器不僅需要動輒數十萬甚至上百萬元的資本支出，還須承擔硬體折舊、散熱維護、電力消耗及技術迭代帶來的淘汰風險。GPU 雲端租用服務恰好解決了這一痛點——團隊只需根據專案需求按小時或按月付費，即可取用頂規的 NVIDIA A100、H100 甚至多卡集群資源，將原本沉重的固定成本轉化為靈活可調的營運支出。这意味着一個三五人的新創團隊，能以接近零門檻的方式啟動大規模模型訓練，不必在「買不起算力」與「放棄實驗」之間做出痛苦取捨。\n\n雲端租用的另一項核心優勢在於弹性伸缩能力。AI 開發流程中，模型實驗階段的運算需求往往波動劇烈：某個下午可能需要八張 GPU 同時進行超參數搜索，夜間卻完全閒置。傳統自建機房無法快速回應這種潮汐式需求，而雲端平台允許團隊在分鐘級別內擴展或縮減執行例，確保每一分錢都花在刀刃上。此外，主流雲端服務商如 AWS、Google Cloud、Azure 以及專精於 AI 算力的 Lambda Labs、RunPod 等平台，均提供預先配置好的深度學習環境與框架映像檔，團隊無須耗費數天組裝驅動程式與 CUDA 函式庫，登入即可開始訓練，大幅縮短了從構想到驗證的時間週期。對於需要快速迭代、向投資人展示雛形的早期團隊而言，這種「時間即金錢」的優勢尤為珍貴。\n\n除了成本與弹性之外，雲端租用還為小型團隊打開了協作與備援的大門。分散在不同城市的成員可以透過同一個雲端工作區共享資料集與訓練結果，避免因版本不一致而產生衝突；當某個節點發生意外故障時， instantly 在另一台機器上重新啟動檢查點恢復訓練，將停機損失降至最低。更重要的是，雲端生態系中湧現了大量針對 AI 工作流程優化的工具——自動擴展的模型服務、一鍵部署的推理端點、整合式的資料標註平台——這些都能讓小型團隊以極低的工程成本獲得過去"
+    },
+    {
+     "ttft_s": 0.071,
+     "tokens": 512,
+     "total_s": 5.22,
+     "decode_tok_s": 99.3,
+     "text": "# GPU 雲端租用：小型 AI 團隊的加速器\n\n在人工智慧浪潮席捲全球的時代，運算資源已成為模型研發的核心命脈，而對於資金有限、人力精簡的小型 AI 團隊而言，自建高效能運算叢集往往是一道難以跨越的門檻。一台搭載數張高階 GPU 的工作站動輒數百萬台幣，尚須考量散熱、電力扩容與持續維護成本，這些開銷對新創公司或學術衍生團隊來說無疑是沉重的負擔。GPU 雲端租用服務恰好解決了這個痛點——團隊只需根據專案階段按需租用運算資源，將資本支出轉為可預期的營運費用，讓每一分預算都能花在刀口上。无论是模型訓練的黃金期還是實驗驗證的低載期，都能靈活調配算力，避免資源閒置造成的浪費。\n\n除了成本結構的優化，GPU 雲端租用更帶來無可比擬的彈性與擴展能力。小型團隊在進行深度學習實驗時，經常需要同時嘗試不同的網路架構、超參數組合或資料前處理策略，这意味着短時間內的算力需求可能暴增數倍。雲端平台讓團隊能在數分鐘內啟動數十個平行運算執行緒，大幅縮短模型迭代週期，使研發節奏不再受制於硬體瓶頸。與此同時，主流雲端服務商如 AWS、Google Cloud 及 Azure 均提供預先配置的深度學習框架映像檔與託管式 MLOps 工具鏈，團隊無須耗費大量時間處理環境搭建與驅動程式相容性問題，工程師得以將心力完全投入到演算法優化與業務邏輯的開發中。這種「開箱即用」的模式，讓小型團隊能以三到五人的規模產出以往需要十人團隊才能完成的研發成果。\n\n展望未來，隨著模型參數規模持續膨脹以及多模態應用的興起，算力需求只會不斷攀升，GPU 雲端租用已不再是「替代方案」，而是小型 AI 團隊參與競爭的「標準配備」。選擇雲端等於選擇了與全球頂尖基礎設施同步成長的可能性——當新一代 GPU 架構問世時，團隊無需等待採購週期即可立即採用。對於志在以有限資源撬動最大價值的 AI 新創而言，擁抱雲端運算不仅是技術決策，更是一種讓生存優勢轉化為競爭壁壘的戰略思維。在算力即實力的時代，善用雲端租用的團隊將"
+    },
+    {
+     "ttft_s": 0.07,
+     "tokens": 512,
+     "total_s": 5.22,
+     "decode_tok_s": 99.5,
+     "text": "# GPU 雲端租用：小型 AI 團隊的致勝關鍵\n\n在人工智慧 rapidly 發展的時代，運算資源已成為模型訓練與產品落地的核心基礎設施。對於小型 AI 團隊而言，自行採購高階 GPU 伺服器往往意味著動輒數百萬元的資本支出，還需承擔硬體折舊、散熱維護、機房電力及專業維運人力等隱性成本。GPU 雲端租用服務的出現，徹底翻轉了這套邏輯——團隊只需依據實際需求按時或按需計費，將固定的巨額資本支出轉化為靈活可調的營運費用。舉例而言，一個五人規模的新創團隊在訓練大型語言模型的關鍵兩週內，可能需要 eight 張 A100 GPU 全速運轉；若自購硬體，這些卡片在專案結束後便可能閒置數月，造成資源浪費。透過雲端平台租用，團隊能在任務結束時立即釋放資源，將寶貴資金投注於演算法研發與資料工程，而非被硬件束縛。\n\n除了成本結構的優化之外，GPU 雲端租用更帶來無可比擬的彈性擴展能力與技術可及性。小型團隊的專案需求常隨客戶規模、模型複雜度或實驗方向而快速變動，雲端平台允許在數分鐘內從單張 GPU 擴展至數百張，無需經歷漫長的採購審批與物流部署流程。這種「運算弹性」讓團隊能同時運行多組超參數搜尋实验，大幅縮短模型迭代週期。更重要的是，雲端供應商通常提供預先配置的深度學習環境，包含 CUDA、PyTorch、TensorFlow 等框架的最新版本，以及分散式訓練工具的整合支援，使小型團隊無需聘請專職系統工程師即可使用頂尖基礎設施，等同於以極低成本獲得大型企業等級的運算能力。\n\n從策略層面审视，GPU 雲端租用還能幫助小型 AI 團隊建立更敏捷的競爭優勢。當團隊能以极低的邊際成本嘗試新架構、驗證商業假設或承接短期專案時，整體創新速度與市場反應力將顯著提升。同時，多數雲端服務器提供跨地域部署选项，讓團隊能就近選擇資料中心以降低延遲，或在不同地區間進行推論服務的水平擴展，為全球化布局奠定基礎。綜合而言，GPU 雲端租用不僅解決了小型團隊「用不起」高效能運算的痛點，更從"
+    }
+   ]
+  },
+  "en": {
+   "decode_tok_s_median": 149.3,
+   "ttft_s_median": 0.069,
+   "tokens": [
+    490,
+    512,
+    511
+   ],
+   "runs": [
+    {
+     "ttft_s": 0.069,
+     "tokens": 490,
+     "total_s": 3.38,
+     "decode_tok_s": 148.0,
+     "text": "# Why Small AI Teams Should Rent Cloud GPUs Instead of Buying Their Own\n\nArtificial intelligence has never been more accessible—or more expensive to pursue. The proliferation of powerful models, from large language networks to image synthesis pipelines, has created a paradox: the tools for building intelligent systems are freely available, yet the hardware required to run them remains stubbornly out of reach for most small teams. For startups and independent researchers operating on tight budgets, renting cloud GPUs has emerged not as a compromise but as a genuinely superior strategy compared to purchasing dedicated hardware.\n\nThe financial argument alone makes cloud GPU rental compelling. A single high-end GPU card, such as an NVIDIA A100, can cost upward of fifteen thousand dollars before accounting for the server infrastructure needed to house it—cooling systems, power supplies, motherboards, and networking equipment that together can easily double or triple the total investment. Add to that the ongoing costs of maintenance, eventual depreciation, and the constant pressure of hardware obsolescence as newer generations arrive every eighteen months or so. Cloud providers like Lambda Labs, Paperspace, and Amazon Web Services allow teams to rent GPU compute by the hour, often for less than two dollars per hour. This means a small team can experiment with model training for weeks without ever committing more capital than a single piece of hardware would have cost outright. There is no idle equipment sitting dark between projects, no depreciation hitting the books, and no capital locked away in silicon that may be outdated before the next funding round closes.\n\nBeyond cost, cloud GPUs offer something equally valuable to small teams: flexibility and speed of access. When a research breakthrough requires testing a new architecture or scaling up training runs for a product demo, cloud infrastructure can be provisioned in minutes rather than weeks. Small teams often need to burst their computational capacity temporarily—to run hyperparameter sweeps across dozens of configurations simultaneously, or to fine-tune models on larger datasets than usual. Cloud platforms make this elastic scaling possible without any procurement process or physical installation. Furthermore, many providers offer access to the latest generation of hardware almost immediately after release, ensuring that small teams are never handicapped by outdated equipment while larger competitors wait for internal IT cycles. The ability to experiment freely, fail quickly, and iterate rapidly is not merely a convenience—it is the fundamental advantage that separates agile startups from slower-moving organizations, and cloud GPU rental puts that advantage squarely within reach of teams that once could barely afford a workstation."
+    },
+    {
+     "ttft_s": 0.068,
+     "tokens": 512,
+     "total_s": 3.37,
+     "decode_tok_s": 155.2,
+     "text": "## Why Cloud GPU Rentals Are a Game-Changer for Small AI Teams\n\nBuilding artificial intelligence products has never been more accessible—or more demanding. The computational horsepower required to train modern neural networks can dwarf most startup budgets, and that reality once seemed like an insurmountable barrier for small teams. Today, however, cloud GPU rentals have fundamentally reshaped the economics of AI development, offering a path that would have been unthinkable just a few years ago. For a three-person machine learning team operating out of a co-working space, renting GPUs on demand isn't merely convenient—it's existential.\n\nThe most immediate benefit is financial. Purchasing high-end GPUs such as NVIDIA's A100 or H100 chips requires a capital outlay that can easily exceed $15,000 per unit before accounting for cooling infrastructure, power upgrades, and maintenance contracts. For a small team, this represents an enormous sunk cost on hardware that may sit idle between training runs. Cloud GPU platforms eliminate that burden entirely. Teams pay only for the compute hours they actually consume, scaling up during intensive model training sessions and scaling down—or shutting off completely—when no work is in progress. This pay-as-you-go model transforms what would otherwise be a fixed capital expense into a flexible operational cost, freeing precious funding for talent acquisition, data collection, or experimentation. Beyond raw savings, cloud rentals also eliminate the depreciation problem. GPUs lose value rapidly as newer generations arrive, and owning hardware means bearing that loss directly. Renting shifts that risk to the provider.\n\nEqually important are the operational advantages that cloud platforms offer beyond cost. Small AI teams rarely have dedicated infrastructure engineers, and managing a physical GPU cluster demands exactly that kind of expertise. Cloud providers handle driver updates, thermal management, hardware failures, and network configuration so teams can focus entirely on model architecture and training strategies. Most platforms also provide pre-configured environments with popular frameworks like PyTorch and TensorFlow already installed, reducing setup time from days to minutes. Perhaps most significantly, cloud GPUs enable elastic scaling: a team that needs to run a massive distributed training job across eight GPUs for forty-eight hours can do so instantly, then return to their normal single-GPU workflow without missing a beat. This flexibility means small teams can tackle projects—such as fine-tuning large language models or processing extensive image datasets—that would otherwise require hardware budgets they simply don't have. In a landscape where speed of iteration often determines survival, cloud GPU rentals give small AI teams the computational muscle to compete on a level playing field with"
+    },
+    {
+     "ttft_s": 0.069,
+     "tokens": 511,
+     "total_s": 3.49,
+     "decode_tok_s": 149.3,
+     "text": "## Why Small AI Teams Should Rent Cloud GPUs Instead of Buying Their Own\n\nBuilding artificial intelligence products demands serious computational muscle, yet most startups and small research teams operate on budgets that make hardware ownership feel like a fantasy. The traditional path—purchasing a rack of high-end GPUs, installing them in a dedicated server room, and maintaining the infrastructure yourself—is riddled with financial and operational pitfalls that can stall progress before it begins. Renting cloud GPUs has emerged as the clear alternative, offering small teams access to world-class computing power without the crushing overhead of ownership.\n\nThe most immediate advantage is financial flexibility. A single NVIDIA A100 GPU can cost upward of ten thousand dollars on the open market, and training a competitive language or vision model often requires dozens of them running in parallel. Cloud providers such as Lambda Labs, AWS, Google Cloud, and Paperspace allow teams to spin up exactly the number of GPUs they need, for exactly as long as they need them, and then release those resources when the job is done. This pay-as-you-go model converts a massive capital expenditure into a manageable operating expense, freeing up limited funds for hiring, data acquisition, or other critical investments. Beyond raw cost, cloud rental eliminates hidden expenses that frequently surprise first-time hardware buyers: electricity bills that scale with heat output, cooling systems, routine maintenance, driver updates, and the eventual depreciation of hardware that becomes obsolete within eighteen months. When a team rents instead of owns, all of those logistical burdens shift to the provider, who maintains clusters optimized for performance and reliability around the clock.\n\nEqually important is the agility cloud GPUs provide in both scaling up and experimenting. Small AI teams rarely know at the outset how much compute a particular architecture or training run will demand. Cloud platforms let researchers launch a small experiment on two GPUs, evaluate results, and then scale to sixty GPUs for a full training cycle—all within hours, without waiting for procurement cycles or hardware deliveries. This elasticity also supports parallel experimentation across multiple team members, since several engineers can work on different model variants simultaneously without competing for the same physical machine. For distributed teams spread across different cities or countries, cloud access removes geographic constraints entirely; every member can tap into the same powerful infrastructure from any laptop with an internet connection. In a landscape where speed of iteration often determines whether a startup thrives or fades, the ability to command elastic, on-demand compute resources is not merely a convenience—it is a fundamental competitive advantage that levels the playing field between well-funded corporations and scrappy, resourceful teams."
+    }
+   ]
+  },
+  "code": {
+   "decode_tok_s_median": 222.8,
+   "ttft_s_median": 0.069,
+   "tokens": [
+    512,
+    512,
+    512
+   ],
+   "runs": [
+    {
+     "ttft_s": 0.07,
+     "tokens": 512,
+     "total_s": 2.32,
+     "decode_tok_s": 227.9,
+     "text": "```python\n\"\"\"LRU Cache implementation using OrderedDict.\"\"\"\n\nfrom collections import OrderedDict\nfrom typing import Optional\n\n\nclass LRUCache:\n    \"\"\"Least Recently Used (LRU) Cache.\n\n    Evicts the least recently used item when capacity is exceeded.\n\n    Args:\n        capacity: Maximum number of items the cache can hold.\n\n    Raises:\n        ValueError: If capacity is not a positive integer.\n    \"\"\"\n\n    def __init__(self, capacity: int) -> None:\n        if capacity <= 0:\n            raise ValueError(\"Capacity must be a positive integer.\")\n        self._capacity: int = capacity\n        self._cache: OrderedDict[int, int] = OrderedDict()\n\n    @property\n    def capacity(self) -> int:\n        \"\"\"Return the maximum capacity of the cache.\"\"\"\n        return self._capacity\n\n    def get(self, key: int) -> Optional[int]:\n        \"\"\"Retrieve the value for the given key.\n\n        Marks the key as most recently used.\n\n        Args:\n            key: The cache key to look up.\n\n        Returns:\n            The associated value, or None if the key is not in the cache.\n        \"\"\"\n        if key not in self._cache:\n            return None\n        self._cache.move_to_end(key)\n        return self._cache[key]\n\n    def put(self, key: int, value: int) -> None:\n        \"\"\"Insert or update a key-value pair.\n\n        If the cache exceeds its capacity after insertion, the least\n        recently used item is evicted.\n\n        Args:\n            key: The cache key.\n            value: The value to store.\n        \"\"\"\n        if key in self._cache:\n            self._cache.move_to_end(key)\n        self._cache[key] = value\n        if len(self._cache) > self._capacity:\n            self._cache.popitem(last=False)\n\n    def __len__(self) -> int:\n        \"\"\"Return the current number of items in the cache.\"\"\"\n        return len(self._cache)\n\n    def __contains__(self, key: int) -> bool:\n        \"\"\"Check whether a key exists in the cache.\"\"\"\n        return key in self._cache\n\n    def __repr__(self) -> str:\n        return f\"LRUCache(capacity={self._capacity}, size={len(self)})\"\n```\n\n```python"
+    },
+    {
+     "ttft_s": 0.069,
+     "tokens": 512,
+     "total_s": 2.37,
+     "decode_tok_s": 222.8,
+     "text": "```python\n\"\"\"LRU Cache implementation with type hints and docstrings.\"\"\"\n\nfrom typing import Optional\n\n\nclass Node:\n    \"\"\"Doubly linked list node for LRU cache.\"\"\"\n\n    __slots__ = (\"key\", \"value\", \"prev\", \"next\")\n\n    def __init__(self, key: Optional[int] = None, value: Optional[int] = None) -> None:\n        self.key = key\n        self.value = value\n        self.prev: Optional[Node] = None\n        self.next: Optional[Node] = None\n\n\nclass LRUCache:\n    \"\"\"Least Recently Used (LRU) Cache.\n\n    Implements a cache with O(1) time complexity for both get and put\n    operations using a hash map combined with a doubly linked list.\n\n    Args:\n        capacity: Maximum number of items the cache can hold. Must be positive.\n\n    Raises:\n        ValueError: If capacity is not a positive integer.\n\n    Example:\n        >>> cache = LRUCache(2)\n        >>> cache.put(1, 10)\n        >>> cache.put(2, 20)\n        >>> cache.get(1)\n        10\n        >>> cache.put(3, 30)  # evicts key 2\n        >>> cache.get(2) is None\n        True\n    \"\"\"\n\n    def __init__(self, capacity: int) -> None:\n        if not isinstance(capacity, int) or capacity <= 0:\n            raise ValueError(\"Capacity must be a positive integer.\")\n        self._capacity = capacity\n        self._map: dict[int, Node] = {}\n        # Sentinel nodes to avoid edge-case checks\n        self._head = Node()  # Most recently used\n        self._tail = Node()  # Least recently used\n        self._head.next = self._tail\n        self._tail.prev = self._head\n\n    def _remove(self, node: Node) -> None:\n        \"\"\"Remove a node from the linked list.\"\"\"\n        node.prev.next = node.next  # type: ignore[union-attr]\n        node.next.prev = node.prev  # type: ignore[union-attr]\n\n    def _add_to_front(self, node: Node) -> None:\n        \"\"\"Add a node right after the head sentinel (most recently used).\"\"\"\n        node.next = self._head.next"
+    },
+    {
+     "ttft_s": 0.069,
+     "tokens": 512,
+     "total_s": 2.39,
+     "decode_tok_s": 220.3,
+     "text": "```python\nfrom typing import Optional\n\n\nclass LRUCache:\n    \"\"\"Least Recently Used (LRU) Cache.\n\n    Implements a fixed-capacity cache that evicts the least recently used\n    item when capacity is exceeded. Both `get` and `put` operate in O(1)\n    time using an ordered dictionary.\n\n    Attributes:\n        capacity: The maximum number of items the cache can hold.\n    \"\"\"\n\n    def __init__(self, capacity: int) -> None:\n        \"\"\"Initialize the LRU cache with a given capacity.\n\n        Args:\n            capacity: Maximum number of items the cache can store.\n                      Must be a positive integer.\n\n        Raises:\n            ValueError: If capacity is not a positive integer.\n        \"\"\"\n        if not isinstance(capacity, int) or capacity <= 0:\n            raise ValueError(\"Capacity must be a positive integer.\")\n        self.capacity = capacity\n        self._cache: dict[str | int, any] = {}\n\n    def get(self, key: str | int) -> Optional[any]:\n        \"\"\"Retrieve the value for a given key and mark it as recently used.\n\n        Args:\n            key: The cache key to look up.\n\n        Returns:\n            The cached value if the key exists, otherwise None.\n        \"\"\"\n        if key not in self._cache:\n            return None\n        self._cache.move_to_end(key)\n        return self._cache[key]\n\n    def put(self, key: str | int, value: any) -> None:\n        \"\"\"Insert or update a key-value pair and mark it as recently used.\n\n        If the cache is at capacity and the key is new, the least recently\n        used item is evicted before inserting the new one.\n\n        Args:\n            key: The cache key.\n            value: The value to store.\n        \"\"\"\n        if key in self._cache:\n            self._cache.move_to_end(key)\n        self._cache[key] = value\n        if len(self._cache) > self.capacity:\n            self._cache.popitem(last=False)\n\n    def __len__(self) -> int:\n        \"\"\"Return the current number of items in the cache.\"\"\"\n        return len(self._cache)\n\n    def __contains__(self, key: str | int) -> bool:\n        \"\"\"Check whether a key exists in the"
+    }
+   ]
+  }
+ },
+ "queue": {
+  "1": {
+   "wall_s": 5.19,
+   "aggregate_tok_s": 98.6,
+   "ttft_s": [
+    0.071
+   ],
+   "per_request_decode_tok_s": [
+    100.0
+   ]
+  },
+  "2": {
+   "wall_s": 9.35,
+   "aggregate_tok_s": 109.6,
+   "ttft_s": [
+    0.071,
+    0.213
+   ],
+   "per_request_decode_tok_s": [
+    55.3,
+    56.1
+   ]
+  },
+  "4": {
+   "wall_s": 13.55,
+   "aggregate_tok_s": 151.2,
+   "ttft_s": [
+    0.074,
+    0.219,
+    0.295,
+    0.373
+   ],
+   "per_request_decode_tok_s": [
+    38.2,
+    38.5,
+    38.7,
+    38.9
+   ]
+  }
+ },
+ "resources_after": {
+  "vram_used_total_mib": "33159, 46068",
+  "ram_used_mib": "29705",
+  "ram_total_mib": "227495"
+ }
+}
