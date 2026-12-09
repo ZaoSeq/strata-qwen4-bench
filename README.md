@@ -57,7 +57,7 @@ pip install opencc-python-reimplemented
 python3 check_text.py data/4090-balanced.json
 ```
 
-`bench.py` 寫出 `results/<名稱>.json`；`data/` 是本次實測的結果。原始數據包含每次請求的首字延遲、輸出 token 數與完整輸出文字。
+`bench.py` 寫出 `results/<名稱>.json`；`data/` 是本次實測的結果。原始數據包含每次請求的首字延遲、輸出 token 數與完整輸出文字；輸出文字中模型提到的雲端業者名稱已改成 `[VENDOR]`，其餘未更動。
 
 ## License
 

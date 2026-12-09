@@ -5,7 +5,7 @@ import sys
 from opencc import OpenCC
 
 SHARED = set("台群峰占")
-ALLOWED_LATIN = {"GPU", "AI", "API", "CPU", "TPU", "CUDA", "NVIDIA", "ROI", "MLOps"}
+ALLOWED_LATIN = {"GPU", "AI", "API", "CPU", "TPU", "CUDA", "NVIDIA", "ROI", "MLOps", "VENDOR"}
 s2t, t2s = OpenCC("s2t"), OpenCC("t2s")
 
 
